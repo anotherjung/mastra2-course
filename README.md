@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/anotherjung-mastra2-course-badge.png)](https://mseep.ai/app/anotherjung-mastra2-course)
+
 # About
 
 A simple, reliable, light, and fast Mastra application demonstrating AI workflows.
